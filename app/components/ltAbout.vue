@@ -50,8 +50,7 @@
     <li>
       <span>{{ t('Version:') }}</span>
       {{ ' ' }}
-      <time :datetime="buildDate">{{ buildDate }}</time
-      >,
+      <time :datetime="buildDate">{{ buildDate }}</time>,
       <a :href="buildVersionLink">
         <code>{{ buildVersion }}</code>
       </a>
