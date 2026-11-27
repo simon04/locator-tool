@@ -30,7 +30,7 @@
     "pot": "angular-gettext-cli --files {,./app/**/}*.{js,html} --dest po/locator-tool.pot --no-line-numbers"
   },
   "dependencies": {
-    "@vueuse/core": "15.0.0",
+    "@vueuse/core": "15.1.0",
     "bootstrap": "6.0.0-alpha.2",
     "bootstrap-icons": "1.13.2",
     "es-toolkit": "1.53.2",
