@@ -182,8 +182,8 @@ importers:
         specifier: 15.0.0
         version: 15.0.0(vue@3.6.0-rc.16(typescript@7.0.2))
       bootstrap:
-        specifier: 6.0.0-alpha.1
-        version: 6.0.0-alpha.1(@floating-ui/dom@1.8.0)(vanilla-calendar-pro@3.4.0)
+        specifier: 6.0.0-alpha.2
+        version: 6.0.0-alpha.2(@floating-ui/dom@1.8.0)(vanilla-calendar-pro@3.4.0)
       bootstrap-icons:
         specifier: 1.13.1
         version: 1.13.1
@@ -1204,10 +1204,10 @@ packages:
   bootstrap-icons@1.13.1:
     resolution: {integrity: sha512-ijombt4v6bv5CLeXvRWKy7CuM3TRTuPEuGaGKvTV5cz65rQSY8RQ2JcHt6b90cBBAC7s8fsf2EkQDldzCoXUjw==}
 
-  bootstrap@6.0.0-alpha.1:
-    resolution: {integrity: sha512-snAWSjKDVdQAyPOtR69Upy247tZq13gw86SMDMZS4wNfBXGNdzbHdIP6GAyaAVJwTX4LjWowY8YYaJkSDv2wGQ==}
+  bootstrap@6.0.0-alpha.2:
+    resolution: {integrity: sha512-AX+LxV8OVqkCOyXGnShIUYLupJ7TSjXwzPUM//xt3YaR01xQoQWXfFNfWFo3rjIuDdTqeZC3k0dXKkf/i6X03A==}
     peerDependencies:
-      '@floating-ui/dom': ^1.7.6
+      '@floating-ui/dom': ^1.8.0
       vanilla-calendar-pro: ^3.4.0
 
   brace-expansion@1.1.14:
@@ -2478,7 +2478,7 @@ snapshots:
 
   bootstrap-icons@1.13.1: {}
 
-  bootstrap@6.0.0-alpha.1(@floating-ui/dom@1.8.0)(vanilla-calendar-pro@3.4.0):
+  bootstrap@6.0.0-alpha.2(@floating-ui/dom@1.8.0)(vanilla-calendar-pro@3.4.0):
     dependencies:
       '@floating-ui/dom': 1.8.0
       vanilla-calendar-pro: 3.4.0

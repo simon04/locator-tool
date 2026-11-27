@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@vueuse/core": "15.0.0",
-    "bootstrap": "6.0.0-alpha.1",
+    "bootstrap": "6.0.0-alpha.2",
     "bootstrap-icons": "1.13.1",
     "es-toolkit": "1.45.1",
     "maplibre-gl": "6.13.0",
