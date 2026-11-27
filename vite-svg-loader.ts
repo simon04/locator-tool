@@ -19,12 +19,13 @@ export const svgLoader = (): Plugin => ({
   transform(source, id) {
     if (!svgRegex.test(id)) return;
     const filename = id.replace(svgRegex, '.svg');
-    const {code} = compileTemplate({
+    const {code, map} = compileTemplate({
       id,
       source,
       filename,
-      transformAssetUrls: false
+      transformAssetUrls: false,
+      compilerOptions: {sourceMap: true}
     });
-    return `${code}\nexport default render`;
+    return {code: `${code}\nexport default render`, map};
   }
 });
