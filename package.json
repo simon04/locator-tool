@@ -45,7 +45,7 @@
     "@vue/tsconfig": "0.9.1",
     "angular-gettext-cli": "1.2.0",
     "angular-gettext-tools": "2.5.3",
-    "happy-dom": "20.14.5",
+    "happy-dom": "21.0.4",
     "typescript": "7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
