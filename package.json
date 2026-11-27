@@ -35,12 +35,12 @@
     "bootstrap-icons": "1.13.1",
     "es-toolkit": "1.45.1",
     "maplibre-gl": "6.13.0",
-    "vue": "3.6.0-rc.10"
+    "vue": "3.6.0-rc.16"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.0.9",
-    "@vue/compiler-sfc": "3.6.0-rc.10",
-    "@vue/server-renderer": "3.6.0-rc.10",
+    "@vue/compiler-sfc": "3.6.0-rc.16",
+    "@vue/server-renderer": "3.6.0-rc.16",
     "@vue/test-utils": "2.5.1",
     "@vue/tsconfig": "0.9.1",
     "angular-gettext-cli": "1.2.0",
